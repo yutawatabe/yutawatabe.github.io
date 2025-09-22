@@ -13,14 +13,20 @@ author_profile: true
 * [**"Networked FDI and third-country intra-firm trade"**](https://doi.org/10.1016/j.iref.2022.10.003), with Okubo Toshihiro, 2023.
   * Published in ***International Review of Economics & Finance***, Volume 83. 
 
+* [**"The Tower of Babel: Localization, translation, and international trade"**](https://doi.org/10.1016/j.euroecorev.2025.105123), with Han Yang and Eugene Kanasheuski, 2025.
+  * Published in ***European Economic Review***, Volume 179.
+
 ## Working Papers
 
 * [**"Triangulating Multinationals and Trade"**](http://yutawatabe.github.io/files/triangulation2023.pdf).
 * [**"Can Digital Distribution Defy the Law of Gravity?"**](http://yutawatabe.github.io/files/Gravity_in_Steam2023.pdf), with Han Yang and Eugene Kanasheuski accepted by ***Canadian Journal of Economics / Revue canadienne d'économique***.
 * [**"New Trade Models, Same Old Emissions?"**](http://yutawatabe.github.io/files/NTSOE.pdf), with Joschka Wanner and Robin Sogalla 2024, submitted 2024.
+* [**"Multinationals, trade and emission"**](https://doi.org/10.20561/0002001329
+), with Joschka Wanner 2024.
+
 ## Research in Progress
 
-* Multinationals, trade and emission, with Joschka Wanner, draft coming soon.
-* Pricing to the market in digital economy, with Han Yang, draft coming soon.
+* Pricing to the market in the digital economy, with Han Yang, draft coming soon.
 * Geography of Urban Delivery Platform, with Ying Chen, draft coming soon.
 * What Industries Are Prone to Carbon Leakage?, with Joschka Wanner and Akari Ono, draft coming soon.
+* Certain Cost of Uncertain Tariffs, with Shunya Ozawa, draft coming soon.
